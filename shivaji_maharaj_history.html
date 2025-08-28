@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>छत्रपती शिवाजी महाराज — संपूर्ण इतिहास</title>
+  <meta name="description" content="छत्रपती शिवाजी महाराज का जीवन, युद्ध, प्रशासन, दुर्ग नीति, नौसेना और विरासत — एक ही पृष्ठ पर।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff8ef;
+      --card:#ffffff;
+      --ink:#1f2937;
+      --muted:#6b7280;
+      --brand:#c2410c;
+      --accent:#f59e0b;
+      --border:#f0e2cc;
+      --shadow: 0 10px 30px rgba(0,0,0,.08);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: radial-gradient(1200px 600px at 10% -10%, #fff1d6 0%, transparent 60%),
+                  radial-gradient(1000px 500px at 120% 10%, #ffe9c0 0%, transparent 60%),
+                  var(--bg);
+      color:var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Serif Devanagari", sans-serif;
+      line-height:1.6;
+    }
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{
+      background: linear-gradient(135deg,#fff7e3,#ffe7b3);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      padding:28px 22px;
+      box-shadow: var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    header:before{
+      content:"";
+      position:absolute; inset:-40px auto auto -40px;
+      width:220px;height:220px;border-radius:50%;
+      background: radial-gradient(circle at 30% 30%, #ffd166, #f59e0b);
+      filter: blur(40px); opacity:.18; pointer-events:none;
+    }
+    .title{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .logo{
+      width:64px;height:64px;border-radius:50%;
+      background: conic-gradient(from 0deg at 50% 50%, #f59e0b, #ef4444, #f59e0b);
+      display:grid;place-items:center;color:white;font-size:28px;font-weight:700;
+      box-shadow: 0 8px 20px rgba(245, 158, 11, .35);
+    }
+    h1{margin:0;font-size:clamp(24px,4vw,36px);font-weight:800;letter-spacing:.2px;color:#7c2d12}
+    .sub{margin-top:6px;color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .chip{padding:6px 10px;border-radius:999px;border:1px solid var(--border);background:#fff; font-size:13px}
+    .grid{display:grid;grid-template-columns: 1fr; gap:18px; margin-top:18px}
+    @media (min-width: 900px){
+      .grid{grid-template-columns: 1.2fr .8fr}
+    }
+    .card{
+      background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+      padding:18px; box-shadow: var(--shadow);
+    }
+    .card h2{margin:0 0 6px 0; font-size:22px;color:#7c2d12}
+    .muted{color:var(--muted)}
+    .timeline{position:relative;padding-left:20px}
+    .timeline:before{content:"";position:absolute;left:8px;top:4px;bottom:4px;width:2px;background:#f1c27b}
+    .tl{
+      position:relative;margin:10px 0 14px 0;padding-left:14px
+    }
+    .tl:before{
+      content:""; position:absolute; left:-2px; top:6px;
+      width:10px;height:10px;border-radius:50%;
+      background:linear-gradient(135deg,#fb923c,#ef4444); box-shadow:0 0 0 3px #fff;
+      border:1px solid #f6d7a8;
+    }
+    .list{margin:10px 0 0 0; padding-left:18px}
+    .badge{display:inline-block;background:#fff4db;border:1px solid #f1c27b;color:#7c2d12;padding:2px 8px;border-radius:999px;font-size:12px}
+    .grid-2{display:grid;grid-template-columns:1fr;gap:14px}
+    @media (min-width: 700px){ .grid-2{grid-template-columns:1fr 1fr} }
+    .footer{
+      text-align:center;color:#7c2d12;margin:12px 0 24px 0;font-size:13px
+    }
+    .qrbar{
+      position:fixed; right:18px; bottom:18px; z-index:50;
+      display:flex; gap:10px; align-items:center;
+    }
+    .btn{
+      background:linear-gradient(135deg,#fb923c,#ef4444);
+      color:#fff;border:none;border-radius:999px;padding:12px 16px;
+      font-weight:700; box-shadow:0 10px 24px rgba(239,68,68,.28); cursor:pointer;
+    }
+    dialog{
+      border:none;border-radius:16px;padding:0; width:min(520px, 92vw);
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+    }
+    .dlg{
+      padding:18px 18px 22px;background:#fff;border:1px solid var(--border);border-radius:16px;
+    }
+    .dlg h3{margin:0 0 10px 0; color:#7c2d12}
+    .qrwrap{display:grid;place-items:center;border:1px dashed #f1c27b;border-radius:12px;padding:16px;background:#fffdf6}
+    .close{background:#eef2ff;border:1px solid #c7d2fe;color:#3730a3;border-radius:10px;padding:8px 10px;font-weight:600;cursor:pointer}
+    .note{font-size:12px;color:var(--muted);margin-top:8px}
+    .credits{font-size:12px;color:#9ca3af;margin-top:14px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <div class="logo">श्री</div>
+        <div>
+          <h1>छत्रपती शिवाजी महाराज — संपूर्ण इतिहास</h1>
+          <div class="sub">जन्म (1630) से राजाभिषेक (1674) और विरासत तक — संक्षिप्त, स्पष्ट और संदर्भों सहित।</div>
+          <div class="chips">
+            <span class="chip">स्वराज्य</span>
+            <span class="chip">दुर्ग नीति</span>
+            <span class="chip">नौसेना</span>
+            <span class="chip">अष्टप्रधान</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>जीवन परिचय</h2>
+        <p><strong>जन्म:</strong> 19 फ़रवरी 1630, शिवनेरी किला (पुणे)। <strong>माता:</strong> राजमाता <em>जिजाबाई</em>, <strong>पिता:</strong> शाहजी भोसले।
+        <strong>गुरु/संस्कार:</strong> दादोजी कोंडदेव के मार्गदर्शन में बाल्यकाल से प्रशासन, युद्धकला और धर्म-नीति की शिक्षा।</p>
+        <p>शिवाजी महाराज ने <em>स्वराज्य</em> के आदर्श पर आधारित एक सक्षम, न्यायप्रिय और समावेशी शासन स्थापित किया —
+        दुर्ग-नीति, गनिमी कावा (गुरिल्ला युद्ध), सुदृढ़ राजस्व व्यवस्था, और समुद्री सुरक्षा हेतु नौसेना—इन सबका दूरगामी प्रभाव पड़ा।</p>
+
+        <div class="timeline">
+          <div class="tl"><span class="badge">1630</span> जन्म शिवनेरी दुर्ग पर।</div>
+          <div class="tl"><span class="badge">1645</span> तोरणा किले का अधिकार — स्वराज्य का पहला दुर्ग।</div>
+          <div class="tl"><span class="badge">1659</span> प्रतापगढ़ पर अफ़ज़ल ख़ान का वध; मराठा शक्ति का उत्कर्ष।</div>
+          <div class="tl"><span class="badge">1663</span> पूना में शाइस्ता ख़ान पर सटीक छापा।</div>
+          <div class="tl"><span class="badge">1665</span> पुरंदर की संधि (मुग़ल-माराठा समझौता)।</div>
+          <div class="tl"><span class="badge">1666</span> आगरा में औरंगज़ेब की दरबार से साहसिक पलायन।</div>
+          <div class="tl"><span class="badge">1670</span> किलों की पुन: प्राप्ति, स्वराज्य विस्तार।</div>
+          <div class="tl"><span class="badge">1674</span> रायगढ़ पर <strong>राजाभिषेक</strong> — छत्रपती की उपाधि।</div>
+          <div class="tl"><span class="badge">1680</span> देहावसान; परंतु स्वराज्य का दीप प्रज्वलित रहा।</div>
+        </div>
+      </article>
+
+      <aside class="card">
+        <h2>त्वरित तथ्य</h2>
+        <ul class="list">
+          <li><strong>राजधानी:</strong> रायगढ़</li>
+          <li><strong>मुख्य नीति:</strong> गनिमी कावा (कुशल गुरिल्ला रणनीति)</li>
+          <li><strong>प्रशासन:</strong> अष्टप्रधान परिषद</li>
+          <li><strong>नौसेना:</strong> सिंधुदुर्ग, विजयदुर्ग जैसे किले; समुद्री मार्गों की सुरक्षा</li>
+          <li><strong>मुद्रा:</strong> होन, शिवराय</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="card">
+      <h2>प्रशासन एवं अष्टप्रधान</h2>
+      <div class="grid-2">
+        <div>
+          <p>शिवाजी महाराज का प्रशासन कुशल और उत्तरदायी था। <em>अष्टप्रधान</em> (आठ मंत्री) प्रणाली से विभाग स्पष्ट थे और उत्तरदायित्व तय।</p>
+          <ul class="list">
+            <li><strong>पेशवा</strong> — प्रधान मन्त्री, नीति समन्वय</li>
+            <li><strong>अमात्य</strong> — वित्त/लेखा</li>
+            <li><strong>सचिव</strong> — पत्र व्यवहार/राजकीय आदेश</li>
+            <li><strong>सुमंत/दबीर</strong> — कूटनीति/विदेश</li>
+            <li><strong>सेनापति</strong> — सेना प्रमुख</li>
+            <li><strong>न्यायाधीश</strong> — न्याय व्यवस्था</li>
+            <li><strong>पंडितराव</strong> — धर्म/दान व्यवस्था</li>
+            <li><strong>सर-ए-नौबत</strong> — दरबार/समारोह</li>
+          </ul>
+        </div>
+        <div>
+          <p><strong>राजस्व</strong>: शेर प्रणाली, लगान में पारदर्शिता; किसानों की सुरक्षा।<br>
+             <strong>धार्मिक नीति</strong>: सभी धर्मों के पूजास्थलों का आदर; अनावश्यक अत्याचार का विरोध।<br>
+             <strong>न्याय</strong>: त्वरित एवं निष्पक्ष न्याय—चिट्ठी व्यवस्था, गुप्तचर तंत्र सशक्त।
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>युद्धकला, दुर्ग एवं नौसेना</h2>
+      <div class="grid-2">
+        <div>
+          <ul class="list">
+            <li><strong>गनिमी कावा</strong> — भूगोल का लाभ, तीव्र आक्रमण, त्वरित लौटना।</li>
+            <li><strong>दुर्ग-नीति</strong> — सह्याद्री की किलाबंदी: तोरणा, राजगढ़, रायगढ़, प्रतापगढ़, सिंहगढ़, पुरंदर, लोहरिगढ़ आदि।</li>
+            <li><strong>नौसेना</strong> — सिंधुदुर्ग, विजयदुर्ग; समुद्री व्यापार/तटीय सुरक्षा हेतु जहाजी बेड़ा।</li>
+          </ul>
+        </div>
+        <div>
+          <p>मार्गों पर नियंत्रण, खुफिया सूचना, स्थानीय जन-समर्थन और उच्च मनोबल—इनसे छोटी टुकड़ियाँ भी अत्यंत प्रभावी सिद्ध हुईं।
+          समंदर पर चौकसी ने विदेशी/शत्रु ताकतों की घुसपैठ पर अंकुश रखा।</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>विरासत</h2>
+      <p>शिवाजी महाराज केवल एक विजेता नहीं, बल्कि लोक-कल्याणकारी शासक के प्रतीक हैं। उनका आदर्श—<em>“स्वराज्य हा माझा जन्मसिद्ध हक्क आहे”</em>—
+      आज भी प्रशासन, सुरक्षा, तथा सांस्कृतिक अस्मिता के मार्गदर्शक सिद्धांत के रूप में प्रेरणा देता है।</p>
+    </section>
+
+    <p class="footer">© लोक-शिक्षण हेतु तैयार किया गया पृष्ठ। आप यह फ़ाइल होस्ट करके जनता के लिए उपलब्ध करा सकते हैं।</p>
+  </div>
+
+  <!-- Floating QR Button and Modal -->
+  <div class="qrbar">
+    <button class="btn" id="openQr">QR साझा करें</button>
+  </div>
+
+  <dialog id="qrDialog">
+    <div class="dlg">
+      <h3>इस पृष्ठ का QR कोड</h3>
+      <div class="qrwrap">
+        <div id="qrcode"></div>
+      </div>
+      <div class="note">होस्ट/पब्लिश करने के बाद यह QR उसी URL को दिखाएगा।</div>
+      <div class="credits">Powered by qrcode.js</div>
+      <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:12px">
+        <button class="close" id="closeQr">बंद करें</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- QR Code JS (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script>
+    (function(){
+      const dlg = document.getElementById('qrDialog');
+      const open = document.getElementById('openQr');
+      const close = document.getElementById('closeQr');
+      let qr = null;
+      function gen(){
+        const url = window.location.href;
+        const box = document.getElementById('qrcode');
+        box.innerHTML = "";
+        qr = new QRCode(box, {
+          text: url,
+          width: 220,
+          height: 220,
+          correctLevel: QRCode.CorrectLevel.M
+        });
+      }
+      open.addEventListener('click', () => {
+        if(typeof QRCode !== 'undefined'){ gen(); }
+        dlg.showModal();
+      });
+      close.addEventListener('click', () => dlg.close());
+    })();
+  </script>
+</body>
+</html>
